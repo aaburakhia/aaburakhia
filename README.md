@@ -1,77 +1,57 @@
-# Hi there, I'm Ahmed Aburakhia 
+# Hi, I'm Ahmed Aburakhia
 
-## About Me
+I'm a PMP-certified professional based in London, Ontario, with experience in technical sales, application engineering, project coordination, and applied research across the oil & gas and materials industries. I'm currently building **[ML4MS](https://github.com/aaburakhia/ML4MS)**, a knowledge initiative focused on applied artificial intelligence for materials science and industrial engineering, alongside a portfolio of Python and machine learning projects.
 
-Senior Materials & Project Engineer specializing in applying **AI/ML** (PyTorch, Scikit-learn) to solve industrial challenges in the energy sector. I combine deep domain expertise in materials science with machine learning to create practical, data-driven solutions.
+## Education & Certifications
 
-🎓 **M.Eng. Mechanical & Materials Engineering** - Western University, Ontario  
-🎓 **AI/ML Certificate** - Fanshawe College  
-💼 **Focus Areas**: Materials Informatics | Computer Vision for Quality Control | Predictive Modeling
+- **M.Sc., Mechanical & Materials Engineering**  
+  Western University (2022)
 
-## What I'm Working On
+- **Graduate Certificate, Applied AI & Machine Learning**  
+  Fanshawe College (2025)
 
-I develop AI-powered tools that bridge the gap between materials science and industrial applications:
+- **Project Management Professional (PMP)**  
+  Project Management Institute (PMI) (2026)
 
-- **Materials Property Prediction**: Using machine learning to predict polymer properties and accelerate materials discovery
-- **Defect Detection Systems**: Computer vision pipelines for automated quality control in manufacturing
-- **Data-Driven Materials Design**: Applying AI to optimize material selection and performance prediction
+## Featured Project: ML4MS
 
-## Technical Stack
+### [ML4MS](https://github.com/aaburakhia/ML4MS)
 
-**Machine Learning & AI**  
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/-Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![Keras](https://img.shields.io/badge/-Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+ML4MS is a knowledge platform that explores how emerging AI technologies can be applied to materials science, asset integrity, and industrial engineering challenges. Topics range from physics-informed machine learning and predictive maintenance to materials discovery and process optimization.
 
-**Data Science & Visualization**  
-![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/-NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/-Matplotlib-11557c?style=flat-square&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/-Seaborn-3776AB?style=flat-square&logo=python&logoColor=white)
-![Plotly](https://img.shields.io/badge/-Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+**Website:** https://aaburakhia.github.io/ML4MS/
 
-**Tools & Platforms**  
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+## Supporting Projects
 
-**Core Competencies**  
-```
-✓ Deep Learning (CNNs, Transfer Learning, Computer Vision)
-✓ Classical ML (XGBoost, Random Forests, SVMs, Ensemble Methods)
-✓ Materials Informatics & Computational Materials Science
-✓ Computer Vision (OpenCV, Image Processing, Defect Detection)
-✓ Feature Engineering & Model Optimization
-✓ End-to-End ML Pipeline Development
-```
+### [Polymer Property Prediction](https://github.com/aaburakhia/polymer-property-prediction)
 
-## Featured Projects
+Developed XGBoost models to predict polymer properties directly from chemical structure data as part of the NeurIPS Open Polymer Prediction Challenge.
 
-### [🧪 Polymer Property Prediction](https://github.com/aaburakhia/polymer-property-prediction)
-A materials informatics project using XGBoost and end-to-end MLOps pipeline to predict key polymer properties. Includes live interactive demo on Hugging Face Spaces.
+### [Steel Defect Detection](https://github.com/aaburakhia/steel-defect-detection)
 
-**Tech**: Python, XGBoost, Scikit-learn, Hugging Face
+Built a computer vision model for detecting and classifying steel surface defects using a U-Net architecture with an EfficientNet-B4 backbone.
 
-### [🔍 Steel Defect Detection](https://github.com/aaburakhia/steel-defect-detection)
-End-to-end deep learning pipeline using computer vision to automatically detect and classify manufacturing defects on steel surfaces for industrial quality control.
+## Professional Background
 
-**Tech**: Python, PyTorch, Computer Vision, Deep Learning
+My industry experience spans technical sales and application engineering roles with **Weatherford** and **Halliburton**, combined with graduate research at **Western University** focused on residual stress analysis and finite element modeling. This blend of industrial experience and engineering research informs the practical perspective behind ML4MS.
 
+## Technical Skills
 
-## Currently Learning
+### Programming & Data
+- Python
+- SQL
+- MATLAB
 
-- Advanced MLOps practices and deployment strategies
-- Deep learning architectures for materials science
-- Cloud-based ML pipelines (AWS/Azure)
+### Machine Learning
+- XGBoost
+- PyTorch
 
-## Let's Connect
+### Analytics & Visualization
+- Tableau
+- Microsoft Excel
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/ahmedaburakhia/)
-- 📧 Open to collaborations in AI for materials science and industrial applications
+## Connect
 
----
-
-💡 *Passionate about using AI to solve real-world problems in materials engineering and manufacturing*
+- **LinkedIn:** https://www.linkedin.com/in/ahmedaburakhia/
+- **GitHub:** https://github.com/aaburakhia
+- **Email:** aaburak@uwo.ca
